@@ -4,7 +4,7 @@ Search and play music directly inside OBS Studio 30-33 with a built-in panel, a 
 
 ## Before you install
 
-Some songs may occasionally fail to play when YouTube requires a Google account sign-in (such as age-restricted or account-gated tracks). OBS Music Player intentionally does not ask you to sign in with your Google account to keep your account safe.
+Some songs may occasionally fail to play when YouTube requires a Google account sign-in. I intentionally do not require you to sign in with your Google account because I don't want anything to happen to your account.
 
 ## Download
 
