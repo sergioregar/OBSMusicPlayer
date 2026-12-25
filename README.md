@@ -4,8 +4,7 @@ Search and play music directly inside OBS Studio 30-33 with a built-in panel, a 
 
 ## Before you install
 
-1. **Unofficial YouTube Music integration.** OBS Music Player streams audio directly from YouTube Music without requiring a login. Because it relies on unofficial endpoints, playback may break if YouTube changes its APIs, and age-restricted tracks or VPN connections that trigger bot checks may not play.
-2. **Music copyright and DMCA.** Playing copyrighted music on stream can lead to muted VODs or takedowns depending on your streaming platform. Use copyright-free tracks or exclude the dedicated **Music Player** Audio Mixer track from your VOD track in OBS.
+Some songs may occasionally fail to play when YouTube requires a Google account sign-in (such as age-restricted or account-gated tracks). OBS Music Player intentionally does not ask you to sign in with your Google account to keep your account safe.
 
 ## Download
 
