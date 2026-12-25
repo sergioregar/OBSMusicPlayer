@@ -61,7 +61,7 @@ bool obs_module_load(void)
     // and restores its docked position and open/closed state across launches.
     obsmp::MusicPlayerDockController::shared().registerDockOnLoad();
     obs_frontend_add_event_callback(onFrontendEvent, nullptr);
-    blog(LOG_INFO, "[obs_music_player] Loaded OBS Music Player v0.8.1");
+    blog(LOG_INFO, "[obs_music_player] Loaded OBS Music Player v0.8.2");
     return true;
 }
 

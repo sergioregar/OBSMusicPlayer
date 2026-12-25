@@ -11,7 +11,7 @@ Search and play music directly inside OBS Studio 30-33 with a built-in panel, a 
 
 | Platform | Download |
 | --- | --- |
-| <img src="assets/windows.svg" width="15" height="15" alt="Windows" /> **Windows (64-bit)** | Installer: [OBSMusicPlayer-0.8.1-OBS30-33-Setup.exe](https://github.com/sergioregar/OBSMusicPlayer/releases/download/v0.8.1/OBSMusicPlayer-0.8.1-OBS30-33-Setup.exe) <br> Portable: [OBSMusicPlayer-0.8.1-OBS30-33-win64.zip](https://github.com/sergioregar/OBSMusicPlayer/releases/download/v0.8.1/OBSMusicPlayer-0.8.1-OBS30-33-win64.zip) |
+| <img src="assets/windows.svg" width="15" height="15" alt="Windows" /> **Windows (64-bit)** | Installer: [OBSMusicPlayer-0.8.2-OBS30-33-Setup.exe](https://github.com/sergioregar/OBSMusicPlayer/releases/download/v0.8.2/OBSMusicPlayer-0.8.2-OBS30-33-Setup.exe) <br> Portable: [OBSMusicPlayer-0.8.2-OBS30-33-win64.zip](https://github.com/sergioregar/OBSMusicPlayer/releases/download/v0.8.2/OBSMusicPlayer-0.8.2-OBS30-33-win64.zip) |
 | Linux | Coming soon |
 | macOS | Coming soon |
 
@@ -30,11 +30,11 @@ Windows 10 (version 2004 or newer) or Windows 11 64-bit, and OBS Studio 30.0 thr
 ## Installation
 
 1. Close OBS Studio.
-2. Download and run [OBSMusicPlayer-0.8.1-OBS30-33-Setup.exe](https://github.com/sergioregar/OBSMusicPlayer/releases/download/v0.8.1/OBSMusicPlayer-0.8.1-OBS30-33-Setup.exe).
+2. Download and run [OBSMusicPlayer-0.8.2-OBS30-33-Setup.exe](https://github.com/sergioregar/OBSMusicPlayer/releases/download/v0.8.2/OBSMusicPlayer-0.8.2-OBS30-33-Setup.exe).
 3. Open OBS Studio and use the **Music Player** dock on the right (or open it from **Docks > Music Player**).
 4. Optional: add **Audio Output Capture (No Music)** in your scene if you want to capture game and desktop sound on the same headphones without music leaking in.
 
-For **OBS Studio Portable**, download [OBSMusicPlayer-0.8.1-OBS30-33-win64.zip](https://github.com/sergioregar/OBSMusicPlayer/releases/download/v0.8.1/OBSMusicPlayer-0.8.1-OBS30-33-win64.zip) and extract the `obs_music_player` folder into `<OBS Portable>\plugins\` on OBS 33, or into `<OBS Portable>\config\obs-studio\plugins\` on OBS 30 to 32.
+For **OBS Studio Portable**, download [OBSMusicPlayer-0.8.2-OBS30-33-win64.zip](https://github.com/sergioregar/OBSMusicPlayer/releases/download/v0.8.2/OBSMusicPlayer-0.8.2-OBS30-33-win64.zip) and extract the `obs_music_player` folder into `<OBS Portable>\plugins\` on OBS 33, or into `<OBS Portable>\config\obs-studio\plugins\` on OBS 30 to 32.
 
 ## License
 

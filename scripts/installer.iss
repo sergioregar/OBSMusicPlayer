@@ -2,7 +2,7 @@
 ; Installs directly to C:\ProgramData\obs-studio\plugins\obs_music_player\
 
 #ifndef MyAppVersion
-  #define MyAppVersion "0.8.1"
+  #define MyAppVersion "0.8.2"
 #endif
 
 #define MyAppName "OBS Music Player"

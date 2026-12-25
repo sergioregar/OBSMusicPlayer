@@ -1,6 +1,6 @@
 [package]
 name = "music_player_core"
-version = "0.8.1"
+version = "0.8.2"
 edition = "2021"
 description = "Native audio search and streaming core for OBS Music Player (OBS Studio 30-33)"
 
