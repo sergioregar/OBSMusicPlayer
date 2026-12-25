@@ -1,0 +1,6 @@
+/target
+/build
+/dist
+/.deps
+*.zip
+*.exe
